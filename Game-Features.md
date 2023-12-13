@@ -17,3 +17,7 @@ Data Table DT_FeaturedPlugins is used to get the dependencies and disallowed plu
 
 Then the EnabledPlugins and DisallowedPlugins arrays are populated with unique elements.
 ![image](https://github.com/polysiens/Advanced-Modular-Framework/assets/61312868/327955f6-e067-476c-83e9-daf3a9368ff7)
+
+***
+After populating the arrays, we loop through EnabledPlugins and load them. If we find disallowed plugins between the enabled ones, we disable them and print a warning. Lastly we remove disallowed plugins from enabled plugins(if there were any), so the EnabledPlugins array holds only enabled plugins. 
+![image](https://github.com/polysiens/Advanced-Modular-Framework/assets/61312868/35bf08ba-73fc-4d5b-985b-5fbe20d5be59)
